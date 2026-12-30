@@ -44,8 +44,8 @@ Instance.new("UIScale",painel).Scale = TAMANHO
 local fundo = criar("ImageLabel",painel,0,0,210,76)
 fundo.ImageTransparency,fundo.ScaleType = 0.5,Enum.ScaleType.Crop
 fundo.Image = "rbxthumb://type=Asset&id="..IMAGEM.."&w=420&h=420"
-local titulo = criar("TextButton",painel,3,3,176,28,"Forsaken Camera Adjustment")
-titulo.TextSize,titulo.BackgroundTransparency = 10,1
+local titulo = criar("TextButton",painel,3,3,176,28,"Forsaken Camera Adjustment v1.0")
+titulo.TextSize,titulo.BackgroundTransparency = 9,1
 local mini = criar("TextButton",painel,180,3,27,27,"-")
 local b = criar("TextButton",painel,8,36,194,32,"Cam: off")
 borda(b)
