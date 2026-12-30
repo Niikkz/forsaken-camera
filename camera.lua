@@ -26,7 +26,7 @@ local function criar(tipo,pai,x,y,larg,alt,txt)
  o.BackgroundColor3,o.BackgroundTransparency,o.BorderSizePixel = P,0.5,0
  Instance.new("UICorner",o).CornerRadius = UDim.new(0,8)
  if txt then
-  o.Text,o.TextSize,o.TextColor3,o.Font = txt,13,V,Enum.Font.GothamBlack
+  o.Text,o.TextSize,o.TextColor3,o.Font = txt,13,Color3.new(1,1,1),Enum.Font.GothamBlack
   o.TextStrokeTransparency = 0.3
  end
  return o
