@@ -47,13 +47,13 @@ fundo.Image = "rbxthumb://type=Asset&id="..IMAGEM.."&w=420&h=420"
 local titulo = criar("TextButton",painel,3,3,176,28,"Forsaken Camera Adjustment v1.0")
 titulo.TextSize,titulo.BackgroundTransparency = 9,1
 local mini = criar("TextButton",painel,180,3,27,27,"-")
-local b = criar("TextButton",painel,8,36,194,32,"Cam: off")
+local b = criar("TextButton",painel,8,36,194,32,"CAM: OFF")
 borda(b)
 
 local on = false
 b.Activated:Connect(function()
  on = not on
- b.Text = on and "Cam: on" or "Cam: off"
+ b.Text = on and "CAM: ON" or "CAM: OFF"
 end)
 mini.Activated:Connect(function()
  b.Visible = not b.Visible
