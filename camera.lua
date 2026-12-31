@@ -44,7 +44,7 @@ Instance.new("UIScale",painel).Scale = TAMANHO
 local fundo = criar("ImageLabel",painel,0,0,210,76)
 fundo.ImageTransparency,fundo.ScaleType = 0.5,Enum.ScaleType.Crop
 fundo.Image = "rbxthumb://type=Asset&id="..IMAGEM.."&w=420&h=420"
-local titulo = criar("TextButton",painel,3,3,176,28,"Forsaken Camera Adjustment v1.0")
+local titulo = criar("TextButton",painel,3,3,176,28,"FORSAKEN CAMERA TOGGLE v1.0")
 titulo.TextSize,titulo.BackgroundTransparency = 9,1
 local mini = criar("TextButton",painel,180,3,27,27,"-")
 local b = criar("TextButton",painel,8,36,194,32,"CAM: OFF")
@@ -80,5 +80,5 @@ game:GetService("RunService"):BindToRenderStep("Cam"..tick(),201,function()
  c.CFrame = c.CFrame+Vector3.new(0,1.5,0)+c.CFrame.RightVector*1.5
 end)
 
-avisar("Camera adjustment script for Forsaken has loaded!", "Script by: Niikkz")
+avisar("Camera Toggle script for Forsaken has loaded!", "Script by: Niikkz")
 print("CAM carregou")
